@@ -25,8 +25,8 @@ importers:
         specifier: ^0.8.0
         version: 0.8.0
       '@atproto/pds':
-        specifier: 0.6.0
-        version: 0.6.0
+        specifier: 0.6.1
+        version: 0.6.1
 
 packages:
 
@@ -171,16 +171,16 @@ packages:
     resolution: {integrity: sha512-DLglhtYsYRbY4H6y9mKc+E6bWQi7xnMoTazWNaZXLFQAvksCYPMjcZ0D+tmPlbSOu+hBL+UYHs6G1eCW6kqVvA==}
     engines: {node: '>=22'}
 
-  '@atproto/oauth-provider-api@0.12.2':
-    resolution: {integrity: sha512-buJ1Wl66IUbfCTlf+e7IvdCA5OXGesLDkbrWxCrZazYZerC7yTpNKT8bXqxv8cOyfQOdiYu52UhpjfTkgw2wbw==}
+  '@atproto/oauth-provider-api@0.12.3':
+    resolution: {integrity: sha512-GUY9Xbu9Nx7PNcYg4uhqGmKo/85AyhdM5cHtn85n/B2Dui9wb4jK6TOY4tAWKa7l/KCEwq+FNWt892zkJD6lbw==}
     engines: {node: '>=22'}
 
-  '@atproto/oauth-provider-ui@0.11.3':
-    resolution: {integrity: sha512-dg9NOvQYvB7u/LsSwEu1xpRnp2dYAOaRPPzJLpJg6+vKcfrXHuD8YxzcOFh+5tkj6yGvo2xCcuOg1TyOVgs0xA==}
+  '@atproto/oauth-provider-ui@0.11.4':
+    resolution: {integrity: sha512-WTXK5P04tUb4pmVizTdgiGejvvJpglO8bLrcflMimZ3GbTGCvZhaJvwFKnfzZajQHVv1pTcVDK0QoXfWlithwQ==}
     engines: {node: '>=22'}
 
-  '@atproto/oauth-provider@0.28.0':
-    resolution: {integrity: sha512-tGd7CI9Pj1Rd375jTggcUS9GVNE+0bVCjwVeba8wjdyeH6CUfMGllxqDDHZ1TwoPV9BlSeC1YAr0+512agX9LQ==}
+  '@atproto/oauth-provider@0.28.1':
+    resolution: {integrity: sha512-Bc85YMRLxYcit2T5kW2UOgINEwq+XtXOBMYDlNrAnr9ks+vtYMSmWs3yhVNqCPeMcYFmIkgtXaW7fc4XYrsY1A==}
     engines: {node: '>=22'}
 
   '@atproto/oauth-resolver@0.0.6':
@@ -195,8 +195,8 @@ packages:
     resolution: {integrity: sha512-Ohj2CA0LI6vhPyeYtL5pelcerQ7+jxL50iHcNYU/Vj3OHrpXSV3N8p4ZBsTH9MQFSpZ2HcCcUW0tERd7sflBHg==}
     engines: {node: '>=22'}
 
-  '@atproto/pds@0.6.0':
-    resolution: {integrity: sha512-dYsHFyo0Y7KApGC0vNRIss8N0DeL6V/Bd/7NC6PXPjgIJYAu7Y5euWcWL+7hhgV7fixDn2eEF2GoP8Mnhvj2Fw==}
+  '@atproto/pds@0.6.1':
+    resolution: {integrity: sha512-bqqnnu090ViW1xPVai722bSq0nWH0IImjxzpiOWQ4Mg2Mb/CS/7QTaNJMfs2+1ikEMwuPSHA8XeJTFV+QZURbQ==}
     engines: {node: ^22.22.3 || ^24.11.1 || >=25.1.0}
 
   '@atproto/repo@0.12.0':
@@ -1368,17 +1368,17 @@ snapshots:
       multiformats: 13.4.2
       zod: 3.25.76
 
-  '@atproto/oauth-provider-api@0.12.2':
+  '@atproto/oauth-provider-api@0.12.3':
     dependencies:
       '@atproto/jwk': 0.8.0
       '@atproto/oauth-types': 0.8.1
       '@atproto/syntax': 0.8.0
 
-  '@atproto/oauth-provider-ui@0.11.3':
+  '@atproto/oauth-provider-ui@0.11.4':
     dependencies:
-      '@atproto/oauth-provider-api': 0.12.2
+      '@atproto/oauth-provider-api': 0.12.3
 
-  '@atproto/oauth-provider@0.28.0':
+  '@atproto/oauth-provider@0.28.1':
     dependencies:
       '@atproto-labs/did-resolver': 0.4.0
       '@atproto-labs/fetch-node': 0.5.0
@@ -1393,8 +1393,8 @@ snapshots:
       '@atproto/jwk-jose': 0.2.5
       '@atproto/lex-document': 0.2.0
       '@atproto/lex-resolver': 0.4.13
-      '@atproto/oauth-provider-api': 0.12.2
-      '@atproto/oauth-provider-ui': 0.11.3
+      '@atproto/oauth-provider-api': 0.12.3
+      '@atproto/oauth-provider-ui': 0.11.4
       '@atproto/oauth-resolver': 0.0.6
       '@atproto/oauth-scopes': 0.6.0
       '@atproto/oauth-types': 0.8.1
@@ -1436,7 +1436,7 @@ snapshots:
       '@atproto/jwk': 0.8.0
       zod: 3.25.76
 
-  '@atproto/pds@0.6.0':
+  '@atproto/pds@0.6.1':
     dependencies:
       '@atproto-labs/fetch': 0.5.0
       '@atproto-labs/fetch-node': 0.5.0
@@ -1456,7 +1456,7 @@ snapshots:
       '@atproto/lex-document': 0.2.0
       '@atproto/lex-json': 0.1.11
       '@atproto/lex-schema': 0.4.0
-      '@atproto/oauth-provider': 0.28.0
+      '@atproto/oauth-provider': 0.28.1
       '@atproto/oauth-scopes': 0.6.0
       '@atproto/oauth-types': 0.8.1
       '@atproto/repo': 0.12.0
