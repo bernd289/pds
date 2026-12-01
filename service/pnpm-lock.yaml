@@ -231,16 +231,16 @@ packages:
     resolution: {integrity: sha512-J2L1/AdkQOyAEt440r+U4vdh3UcyDk+ybwGd0hWLTNCbS+t2TykGcp3/tNK2H8zHjIzsrsF2B/5YiGCt5tl5yA==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-cloudfront@3.1182.0':
-    resolution: {integrity: sha512-CtfTCCPfnX86R0iYtWSO9rpsAMdOFOA3r5Sta51XH0QaGfLCkjh/nkOgHqZAkSDoEugkQEve6/lmffJ6aSbg/g==}
+  '@aws-sdk/client-cloudfront@3.1183.0':
+    resolution: {integrity: sha512-zOLNVhJZ/N0AlZ5yfVYcrFXiDi2vFHXagblfx+E3uPp32b4mABN0UtjAUWmh/KyCkVSQMsu+lGVr57d6cO6a0g==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-kms@3.1182.0':
-    resolution: {integrity: sha512-dInFcea9TKVoohY3nUBSl2VA+JR4zNtnXEr8KqMqIpzKwPrm1k0n4Bt/u1aps/Nn/HA9WnjOwsi6BSx6rh1L6g==}
+  '@aws-sdk/client-kms@3.1183.0':
+    resolution: {integrity: sha512-ORHul6D+47h/WbkrAQUBoh7fOmZQsjygPuFXPix25IGcSRM2LiCQBcNBXVIxXI8o+wIKtQl/oVqJ5l+H3ykaOg==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-s3@3.1182.0':
-    resolution: {integrity: sha512-Q7/gY5zuFd3/J7WVlivzVNYP9WHcbKVbsAT4rpoF8H2QAEnVfDoBMKth5i8hXQ/WkVJ9M8Obs1Zt6VaCYbaloQ==}
+  '@aws-sdk/client-s3@3.1183.0':
+    resolution: {integrity: sha512-xKt74HAAMmqsQxLZVkQTwH55+ctLWsrpoKp05SPM2ZEBK5s3splXrUUQlwBpM+KMlxk1JktPdMy3e4N2rGz49A==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.981.2':
@@ -1178,10 +1178,10 @@ snapshots:
       '@atproto/common': 0.8.15
       '@atproto/crypto': 0.5.9
       '@atproto/repo': 0.12.0
-      '@aws-sdk/client-cloudfront': 3.1182.0
-      '@aws-sdk/client-kms': 3.1182.0
-      '@aws-sdk/client-s3': 3.1182.0
-      '@aws-sdk/lib-storage': 3.879.0(@aws-sdk/client-s3@3.1182.0)
+      '@aws-sdk/client-cloudfront': 3.1183.0
+      '@aws-sdk/client-kms': 3.1183.0
+      '@aws-sdk/client-s3': 3.1183.0
+      '@aws-sdk/lib-storage': 3.879.0(@aws-sdk/client-s3@3.1183.0)
       '@noble/curves': 1.9.7
       multiformats: 13.4.2
       uint8arrays: 5.1.1
@@ -1568,7 +1568,7 @@ snapshots:
       '@smithy/types': 4.20.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-cloudfront@3.1182.0':
+  '@aws-sdk/client-cloudfront@3.1183.0':
     dependencies:
       '@aws-sdk/core': 3.981.2
       '@aws-sdk/credential-provider-node': 3.972.100
@@ -1579,7 +1579,7 @@ snapshots:
       '@smithy/types': 4.20.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-kms@3.1182.0':
+  '@aws-sdk/client-kms@3.1183.0':
     dependencies:
       '@aws-sdk/core': 3.981.2
       '@aws-sdk/credential-provider-node': 3.972.100
@@ -1590,7 +1590,7 @@ snapshots:
       '@smithy/types': 4.20.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-s3@3.1182.0':
+  '@aws-sdk/client-s3@3.1183.0':
     dependencies:
       '@aws-sdk/checksums': 3.1002.7
       '@aws-sdk/core': 3.981.2
@@ -1699,9 +1699,9 @@ snapshots:
       '@smithy/types': 4.20.0
       tslib: 2.9.1
 
-  '@aws-sdk/lib-storage@3.879.0(@aws-sdk/client-s3@3.1182.0)':
+  '@aws-sdk/lib-storage@3.879.0(@aws-sdk/client-s3@3.1183.0)':
     dependencies:
-      '@aws-sdk/client-s3': 3.1182.0
+      '@aws-sdk/client-s3': 3.1183.0
       '@smithy/abort-controller': 4.4.2
       '@smithy/middleware-endpoint': 4.7.2
       '@smithy/smithy-client': 4.15.2
