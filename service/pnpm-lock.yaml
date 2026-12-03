@@ -711,8 +711,8 @@ packages:
   inherits@2.0.4:
     resolution: {integrity: sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==}
 
-  ioredis@6.1.0:
-    resolution: {integrity: sha512-0ooWUoxEiWEcCA0FFBsmCnYHnjiFgWPQwA144NxpQzLIVkW20JUjAoKtMg+7spFn+6OAI68XwpcLcGKW5xe4UA==}
+  ioredis@6.1.1:
+    resolution: {integrity: sha512-aLLXoW/hhTysX3B2DFhVRZSaJ2J58xWDh7Z96Eyvph8sYQI7TBTzQ2emR7dqdHO+2+JpfVJut5zaXHYFJQRhVQ==}
     engines: {node: '>=20.0.0'}
 
   ipaddr.js@1.9.1:
@@ -807,8 +807,8 @@ packages:
     resolution: {integrity: sha512-RJUC6640QV1PzTHHapOrc6IzrAJUZtk2BdVdINZ9VTLm+mcQNyBO9LYyhrnufkzqiD9l8hPLJ97rSyK4WanPNg==}
     engines: {node: '>= 10.23.0'}
 
-  nodemailer@10.6.2:
-    resolution: {integrity: sha512-YZFYjE+wUnu1/lCmB/maoHrU2S1WEsHX+1+91CBX4YCEuvr+Gh/ZJ0GWlaaUJ0iMfzKwYEBXfOK4YO5QLEbRMw==}
+  nodemailer@10.6.3:
+    resolution: {integrity: sha512-Dv3Q5hYfKOhVzrs6NeJDJm29wurE9pgoVLu7u/o7yvyRQxh1TFTVMPmBtgAZA7SS3SP2nC3RcwMf7vgxlyc21g==}
     engines: {node: '>=20.0.0'}
 
   object-assign@4.1.1:
@@ -1157,10 +1157,10 @@ snapshots:
       '@atproto-labs/simple-store': 0.5.2
       lru-cache: 10.4.3
 
-  '@atproto-labs/simple-store-redis@0.1.8(ioredis@6.1.0)':
+  '@atproto-labs/simple-store-redis@0.1.8(ioredis@6.1.1)':
     dependencies:
       '@atproto-labs/simple-store': 0.5.2
-      ioredis: 6.1.0
+      ioredis: 6.1.1
 
   '@atproto-labs/simple-store@0.5.2': {}
 
@@ -1407,7 +1407,7 @@ snapshots:
       disposable-email-domains-js: 1.27.0
       forwarded: 0.2.0
       http-errors: 2.0.1
-      ioredis: 6.1.0
+      ioredis: 6.1.1
       jose: 5.10.0
       zod: 3.25.76
     transitivePeerDependencies:
@@ -1442,7 +1442,7 @@ snapshots:
       '@atproto-labs/fetch-node': 0.5.0
       '@atproto-labs/simple-store': 0.5.2
       '@atproto-labs/simple-store-memory': 0.2.7
-      '@atproto-labs/simple-store-redis': 0.1.8(ioredis@6.1.0)
+      '@atproto-labs/simple-store-redis': 0.1.8(ioredis@6.1.1)
       '@atproto-labs/xrpc-utils': 0.1.41
       '@atproto/aws': 0.4.0
       '@atproto/common': 0.8.15
@@ -1477,10 +1477,10 @@ snapshots:
       file-type: 22.3.0
       handlebars: 4.7.10
       http-terminator: 3.2.0
-      ioredis: 6.1.0
+      ioredis: 6.1.1
       jose: 5.10.0
       kysely: 0.29.9
-      nodemailer: 10.6.2
+      nodemailer: 10.6.3
       nodemailer-html-to-text: 3.2.0
       p-queue: 8.1.1
       pino: 10.4.0
@@ -2200,7 +2200,7 @@ snapshots:
 
   inherits@2.0.4: {}
 
-  ioredis@6.1.0:
+  ioredis@6.1.1:
     dependencies:
       '@ioredis/commands': 2.4.0
       debug: 4.4.3
@@ -2268,7 +2268,7 @@ snapshots:
     dependencies:
       html-to-text: 7.1.1
 
-  nodemailer@10.6.2: {}
+  nodemailer@10.6.3: {}
 
   object-assign@4.1.1: {}
 
