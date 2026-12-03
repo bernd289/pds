@@ -878,8 +878,8 @@ packages:
     resolution: {integrity: sha512-bk1ZMTwG/Vymx+zPoa28MhNzucFvXJWp3csrSuxuHPSMeUettaCoQ5Jvg07mtC4JGNpcfTwz41oVCnNgBK9+vA==}
     hasBin: true
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -1252,7 +1252,7 @@ snapshots:
     dependencies:
       '@atproto/lex-document': 0.2.0
       '@atproto/lex-schema': 0.4.0
-      prettier: 3.10.1
+      prettier: 3.10.2
       ts-morph: 27.0.2
       tslib: 2.9.1
       yargs: 18.2.0
@@ -1299,7 +1299,7 @@ snapshots:
       '@atproto/lex-rpc': 0.3.2
       '@atproto/lex-schema': 0.4.0
       '@atproto/syntax': 0.8.0
-      prettier: 3.10.1
+      prettier: 3.10.2
       tslib: 2.9.1
       yargs: 18.2.0
     transitivePeerDependencies:
@@ -2334,7 +2334,7 @@ snapshots:
       sonic-boom: 4.2.1
       thread-stream: 4.2.1
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   process-warning@5.1.1: {}
 
