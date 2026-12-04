@@ -25,8 +25,8 @@ importers:
         specifier: ^0.8.1
         version: 0.8.1
       '@atproto/pds':
-        specifier: 0.6.3
-        version: 0.6.3
+        specifier: 0.6.4
+        version: 0.6.4
 
 packages:
 
@@ -195,8 +195,8 @@ packages:
     resolution: {integrity: sha512-dkXZQHNlHhgcGF/Nc6nFGlpQo2JqXqk4gLVWkySeZczj+FM5cuhzTd3Wt2ys8sTOQX2pM0lsHnvaLhkdMjz1Tg==}
     engines: {node: '>=22'}
 
-  '@atproto/pds@0.6.3':
-    resolution: {integrity: sha512-imcSO+1H7v2yO/3wYIk29dsFGGAH4nl7mIVAkUnpOkSs95FvhHM8MyYBQoYK5S9ZxrBctiV2RKOnFlt+Qu1t3Q==}
+  '@atproto/pds@0.6.4':
+    resolution: {integrity: sha512-96UsAjqBbv4eCjEqNsay7pKioNBo+GW/gdmoWwd0uUuOlCwkMiSuPT38+qlqobiYhRT6vymZEu0VWF3xiHjaUw==}
     engines: {node: ^22.22.3 || ^24.11.1 || >=25.1.0}
 
   '@atproto/repo@0.12.0':
@@ -1436,7 +1436,7 @@ snapshots:
       '@atproto/jwk': 0.8.0
       zod: 3.25.76
 
-  '@atproto/pds@0.6.3':
+  '@atproto/pds@0.6.4':
     dependencies:
       '@atproto-labs/fetch': 0.5.0
       '@atproto-labs/fetch-node': 0.6.0
