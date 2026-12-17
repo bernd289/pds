@@ -8,6 +8,6 @@
   "license": "MIT",
   "dependencies": {
     "@atproto/lex": "^0.8.4",
-    "@atproto/pds": "0.7.1"
+    "@atproto/pds": "0.7.2"
   }
 }

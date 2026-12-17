@@ -26,8 +26,8 @@ importers:
         specifier: ^0.8.4
         version: 0.8.4
       '@atproto/pds':
-        specifier: 0.7.1
-        version: 0.7.1
+        specifier: 0.7.2
+        version: 0.7.2
 
 packages:
 
@@ -196,13 +196,9 @@ packages:
     resolution: {integrity: sha512-FGwxg6l4GAm4UB1MCZ4/2K2+khTbcm05noOAE7fHL6S9+0Uis7HMiP9G3wCExMiI/sGfnuqFQj5PCqbxAR+l7Q==}
     engines: {node: '>=22'}
 
-  '@atproto/pds@0.7.1':
-    resolution: {integrity: sha512-ZM1s5/QuhL9GDSLEB/gqc2CQs3FPF9e4LvRxswfLIvpAPUPSiELBHFNQAvOvWNIq0hRNKZUbsTa2eOk9BUrcbQ==}
+  '@atproto/pds@0.7.2':
+    resolution: {integrity: sha512-xZkUIiqZY/2bBPrbSG4lGH+xaA3/WEY+iduzQSRpBVF9T1K4apZaBEsTmyZRI6h00n2p1rMcdKk2ecJmvgJy1g==}
     engines: {node: ^22.22.3 || ^24.11.1 || >=25.1.0}
-
-  '@atproto/repo@0.12.2':
-    resolution: {integrity: sha512-dYXujsNL7I6wBJs2PJccGi+CkiNVzqPYLJjbBTtSBdlaj6rrfEQu7EVmEdkgQ3Xcan9hvLqxo4DqCH9JZNmHBg==}
-    engines: {node: '>=22'}
 
   '@atproto/repo@0.13.0':
     resolution: {integrity: sha512-YuV6lG5IMDTxN1R2BhFlqRQY+k6Z2z21jr1CiZsMfT9+H7Rp2NdOfL+0I34exytwD+LQX+HIeZ9CHNzFycUr4w==}
@@ -1434,7 +1430,7 @@ snapshots:
       '@atproto/jwk': 0.9.0
       zod: 3.25.76
 
-  '@atproto/pds@0.7.1':
+  '@atproto/pds@0.7.2':
     dependencies:
       '@atproto-labs/fetch': 0.5.1
       '@atproto-labs/fetch-node': 0.6.1
@@ -1457,7 +1453,7 @@ snapshots:
       '@atproto/oauth-provider': 0.30.1
       '@atproto/oauth-scopes': 0.6.0
       '@atproto/oauth-types': 0.9.1
-      '@atproto/repo': 0.12.2
+      '@atproto/repo': 0.13.0
       '@atproto/space': 0.1.2
       '@atproto/star': 0.1.2
       '@atproto/syntax': 0.8.0
@@ -1491,16 +1487,6 @@ snapshots:
       - bufferutil
       - supports-color
       - utf-8-validate
-
-  '@atproto/repo@0.12.2':
-    dependencies:
-      '@atproto/car': 0.1.2
-      '@atproto/common-web': 0.5.23
-      '@atproto/crypto': 0.5.9
-      '@atproto/lex-cbor': 0.1.13
-      '@atproto/lex-data': 0.1.13
-      '@atproto/syntax': 0.8.0
-      zod: 3.25.76
 
   '@atproto/repo@0.13.0':
     dependencies:
