@@ -336,8 +336,8 @@ packages:
   '@hapi/bourne@3.0.0':
     resolution: {integrity: sha512-Waj1cwPXJDucOib4a3bAISsKJVb15MKi9IvmTI/7ssVEm6sywXGjVJDhl6/umt1pK1ZS7PacXU3A1PmFKHEZ2w==}
 
-  '@hapi/content@6.0.3':
-    resolution: {integrity: sha512-ksXemMNZAwPq/mu1a9TZ7LDUSgMR9sexBgpalF3nrP6SM42ARlnBZs58IS5Ay+o4o7y6tFNXL+rMJkQ5ghvCSw==}
+  '@hapi/content@6.0.4':
+    resolution: {integrity: sha512-fQVQYBxch188bJ+be6MNfHpvy/ItnVVb5CsBdRWZ1m9V3ONinwsEUnaDP5qCevH2oLEUfrdZOVv7SKahR7vzJw==}
 
   '@hapi/hoek@11.0.7':
     resolution: {integrity: sha512-HV5undWkKzcB4RZUusqOpcgxOaq6VOAH7zhhIr2g3G8NF/MlFO75SjOr2NfuSx0Mh40+1FqCkagKLJRykUWoFQ==}
@@ -1394,7 +1394,7 @@ snapshots:
       '@hapi/accept': 6.0.3
       '@hapi/address': 5.1.1
       '@hapi/bourne': 3.0.0
-      '@hapi/content': 6.0.3
+      '@hapi/content': 6.0.4
       cookie: 0.7.2
       disposable-email-domains-js: 1.27.0
       forwarded: 0.2.0
@@ -1785,7 +1785,7 @@ snapshots:
 
   '@hapi/bourne@3.0.0': {}
 
-  '@hapi/content@6.0.3':
+  '@hapi/content@6.0.4':
     dependencies:
       '@hapi/boom': 10.0.1
 
