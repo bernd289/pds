@@ -339,8 +339,8 @@ packages:
   '@hapi/content@6.0.4':
     resolution: {integrity: sha512-fQVQYBxch188bJ+be6MNfHpvy/ItnVVb5CsBdRWZ1m9V3ONinwsEUnaDP5qCevH2oLEUfrdZOVv7SKahR7vzJw==}
 
-  '@hapi/hoek@11.0.7':
-    resolution: {integrity: sha512-HV5undWkKzcB4RZUusqOpcgxOaq6VOAH7zhhIr2g3G8NF/MlFO75SjOr2NfuSx0Mh40+1FqCkagKLJRykUWoFQ==}
+  '@hapi/hoek@11.0.8':
+    resolution: {integrity: sha512-DVGVxcmIa9wtnuFU7MwD+Z5tFvG0R7PWzgsq5D3N6GZmHZBY06QxNJfwlBZHKiKYDUbeSi4ixAc9kTS5D8ODwA==}
 
   '@ioredis/commands@2.4.0':
     resolution: {integrity: sha512-fyu7ZM5RvtsYZ3pz4DFlPqSGB3aoVD9ir0vL6/TLtRo8EMuC7f0Z+qGBskDkUL/gJs5fzelxityZAfNNUCrVrQ==}
@@ -1072,8 +1072,8 @@ packages:
     resolution: {integrity: sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww==}
     engines: {node: '>=18'}
 
-  ws@8.23.3:
-    resolution: {integrity: sha512-ezVYJPCegmCKBHT601xMRCmEkPIfkpOPwDjbAtrqG2JTYl5BlJgC5EUDoHRCq81oSMoqA0Tr0S4pns1xtL+PSg==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -1519,7 +1519,7 @@ snapshots:
 
   '@atproto/ws-client@0.2.4':
     dependencies:
-      ws: 8.23.3
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -1541,7 +1541,7 @@ snapshots:
       http-errors: 2.0.1
       mime-types: 3.0.2
       rate-limiter-flexible: 2.4.2
-      ws: 8.23.3
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -1773,15 +1773,15 @@ snapshots:
   '@hapi/accept@6.0.3':
     dependencies:
       '@hapi/boom': 10.0.1
-      '@hapi/hoek': 11.0.7
+      '@hapi/hoek': 11.0.8
 
   '@hapi/address@5.1.1':
     dependencies:
-      '@hapi/hoek': 11.0.7
+      '@hapi/hoek': 11.0.8
 
   '@hapi/boom@10.0.1':
     dependencies:
-      '@hapi/hoek': 11.0.7
+      '@hapi/hoek': 11.0.8
 
   '@hapi/bourne@3.0.0': {}
 
@@ -1789,7 +1789,7 @@ snapshots:
     dependencies:
       '@hapi/boom': 10.0.1
 
-  '@hapi/hoek@11.0.7': {}
+  '@hapi/hoek@11.0.8': {}
 
   '@ioredis/commands@2.4.0': {}
 
@@ -2531,7 +2531,7 @@ snapshots:
       string-width: 7.2.0
       strip-ansi: 7.2.0
 
-  ws@8.23.3: {}
+  ws@8.23.4: {}
 
   y18n@5.0.8: {}
 
