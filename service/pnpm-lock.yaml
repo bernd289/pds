@@ -348,12 +348,8 @@ packages:
   '@ipld/dag-cbor@9.2.7':
     resolution: {integrity: sha512-ZmfXmElRWATr+hoUTSAOr6HUcjVhOcNHDqgczc76qte2DHHFEK0ZhNzUcdTDQhF/VSIvf2ioaRTRLWwLc83sNw==}
 
-  '@noble/curves@1.9.7':
-    resolution: {integrity: sha512-gbKGcRUYIjA3/zCCNaWDciTMFI0dCkvou3TL8Zmy5Nc7sJ47a0jtOeZoTaMxkuqRo9cRhjOdZJXegxYE5FN/xw==}
-    engines: {node: ^14.21.3 || >=16}
-
-  '@noble/hashes@1.8.0':
-    resolution: {integrity: sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==}
+  '@noble/curves@1.9.8':
+    resolution: {integrity: sha512-TguATpochbk7GqXasVogpMFl19U9bflgy5P8XWCo1LXwAieDrKaA4vh5/vkolYqfrdSkqcCfWFxyD4MVGDE+Sg==}
     engines: {node: ^14.21.3 || >=16}
 
   '@noble/hashes@1.8.2':
@@ -1175,7 +1171,7 @@ snapshots:
       '@aws-sdk/client-s3': 3.1196.0
       '@aws-sdk/lib-storage': 3.1196.0
       '@aws-sdk/s3-request-presigner': 3.1196.0
-      '@noble/curves': 1.9.7
+      '@noble/curves': 1.9.8
       uint8arrays: 5.1.1
 
   '@atproto/car@0.1.2':
@@ -1210,13 +1206,13 @@ snapshots:
 
   '@atproto/crypto@0.5.4':
     dependencies:
-      '@noble/curves': 1.9.7
+      '@noble/curves': 1.9.8
       '@noble/hashes': 1.8.2
       uint8arrays: 5.1.1
 
   '@atproto/crypto@0.5.9':
     dependencies:
-      '@noble/curves': 1.9.7
+      '@noble/curves': 1.9.8
       '@noble/hashes': 1.8.2
       uint8arrays: 5.1.1
 
@@ -1461,7 +1457,7 @@ snapshots:
       '@atproto/xrpc-server': 0.13.25
       '@did-plc/lib': 1.0.0
       '@hapi/address': 5.1.1
-      '@noble/curves': 1.9.7
+      '@noble/curves': 1.9.8
       '@opentelemetry/api': 1.10.0
       better-sqlite3: 13.2.0
       compression: 1.8.2
@@ -1801,11 +1797,9 @@ snapshots:
       cborg: 5.1.11
       multiformats: 13.4.2
 
-  '@noble/curves@1.9.7':
+  '@noble/curves@1.9.8':
     dependencies:
-      '@noble/hashes': 1.8.0
-
-  '@noble/hashes@1.8.0': {}
+      '@noble/hashes': 1.8.2
 
   '@noble/hashes@1.8.2': {}
 
