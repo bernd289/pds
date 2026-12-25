@@ -986,8 +986,8 @@ packages:
     resolution: {integrity: sha512-yDPMNjp4WyfYBkHnjIRLfca1i6KMyGCtsVgoKe/z1+6vukgaENdgGBZt+ZmKPc4gavvEZ5OgHfHdrazhgNyG7w==}
     engines: {node: '>=12'}
 
-  strtok3@10.10.1:
-    resolution: {integrity: sha512-uuXU2KlNtsS0DzVX2XrWkinJexA8aKUORvf4h1sbejC8YB572RgXo5iwo3hK/io/dEp77eR2101wHZF3Tm2z9A==}
+  strtok3@10.11.0:
+    resolution: {integrity: sha512-ptaGBJqEqycXA16kl4C/uJMfGQS/zfg0mMOmkBUUS4yFf8R5m98aZNkvStLS1EhF/B2bEHFLnxFuZGPo7PRVZQ==}
     engines: {node: '>=18'}
 
   structured-headers@1.0.1:
@@ -1476,7 +1476,7 @@ snapshots:
       p-queue: 8.1.1
       pino: 10.4.0
       pino-http: 11.0.0
-      strtok3: 10.10.1
+      strtok3: 10.11.0
       uint8arrays: 5.1.1
       undici: 8.14.1
       zod: 3.25.76
@@ -1845,7 +1845,7 @@ snapshots:
   '@tokenizer/inflate@0.6.1':
     dependencies:
       debug: 4.4.3
-      strtok3: 10.10.1
+      strtok3: 10.11.0
       token-types: 6.2.1
     transitivePeerDependencies:
       - supports-color
@@ -2082,7 +2082,7 @@ snapshots:
   file-type@22.4.0:
     dependencies:
       '@tokenizer/inflate': 0.6.1
-      strtok3: 10.10.1
+      strtok3: 10.11.0
       token-types: 6.2.1
       uint8array-extras: 1.6.0
     transitivePeerDependencies:
@@ -2460,7 +2460,7 @@ snapshots:
     dependencies:
       ansi-regex: 6.6.0
 
-  strtok3@10.10.1:
+  strtok3@10.11.0:
     dependencies:
       '@tokenizer/token': 1.0.0
 
