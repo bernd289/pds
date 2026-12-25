@@ -1,13 +1,13 @@
 FROM node:26-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33 AS build
 
 WORKDIR /app
+
+ADD --chmod=755 https://github.com/SocketDev/sfw-free/releases/latest/download/sfw-free-musl-linux-x86_64 /usr/local/bin/sfw
+RUN sfw npm i -g pnpm@12
+
 COPY ./service ./
 
-RUN wget -O /usr/local/bin/sfw \
-      https://github.com/SocketDev/sfw-free/releases/latest/download/sfw-free-musl-linux-x86_64 \
- && chmod +x /usr/local/bin/sfw \
- && npm i -g pnpm@12 \
- && sfw pnpm install --prod --no-optional --frozen-lockfile \
+RUN sfw pnpm install --prod --no-optional --frozen-lockfile \
  && find /app/node_modules/.pnpm -path '*/better-sqlite3/prebuilds/*.node' ! -name "linuxmusl-$(node -p 'process.arch').node" -delete
 
 FROM node:26-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33 AS run
