@@ -2,12 +2,14 @@ FROM node:26-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee8
 
 WORKDIR /app
 
-ADD --chmod=755 https://github.com/SocketDev/sfw-free/releases/latest/download/sfw-free-musl-linux-x86_64 /usr/local/bin/sfw
-RUN sfw npm i -g pnpm@12
+ADD --chmod=755 https://github.com/DataDog/supply-chain-firewall/releases/latest/download/scfw-linux-amd64 /usr/local/bin/scfw
+ENV SCFW_PROXY_ENABLED=1
+RUN apk add --no-cache gcompat \
+ && scfw run --error-on-block -- npm i -g pnpm@12
 
 COPY ./service ./
 
-RUN sfw pnpm install --prod --no-optional --frozen-lockfile \
+RUN scfw run --error-on-block -- pnpm install --prod --no-optional --frozen-lockfile \
  && find /app/node_modules/.pnpm -path '*/better-sqlite3/prebuilds/*.node' ! -name "linuxmusl-$(node -p 'process.arch').node" -delete
 
 FROM node:26-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33 AS run
